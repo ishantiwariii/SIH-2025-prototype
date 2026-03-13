@@ -1,0 +1,41 @@
+{
+  "pm_answers": {
+    "overview": "The Prime Minister’s Internship Scheme (PMIS) is a government program connecting youth with internships in India. Interns get hands-on experience and a monthly stipend.",
+    "what is pm internship": "The Prime Minister’s Internship Scheme (PMIS) is a government program connecting youth with internships in India. Interns get hands-on experience and a monthly stipend.",
+    "eligibility": "Eligibility: Indian residents, age ~21–24, not in full-time education/employment. Specific rules may vary by phase; check the official portal for exact criteria.",
+    "eligibility criteria": "Eligibility: Indian residents, age ~21–24, not in full-time education/employment. Specific rules may vary by phase; check the official portal for exact criteria.",
+    "eligible": "Eligibility: Indian residents, age ~21–24, not in full-time education/employment. Specific rules may vary by phase; check the official portal for exact criteria.",
+    "who can apply": "Eligibility: Indian residents, age ~21–24, not in full-time education/employment. Specific rules may vary by phase; check the official portal for exact criteria.",
+    "stipend": "Stipend: approx. ₹5,000/month in many listings; some phases include a one-time joining grant. Exact amounts vary by implementation and organisation.",
+    "salary": "Stipend: approx. ₹5,000/month in many listings; some phases include a one-time joining grant. Exact amounts vary by implementation and organisation.",
+    "how to apply": "Apply via the official PM Internship portal; the portal uses eKYC/Aadhaar and lets applicants apply to listed opportunities.",
+    "application process": "Apply via the official PM Internship portal; the portal uses eKYC/Aadhaar and lets applicants apply to listed opportunities."
+  },
+  "generic_answers": {
+    "internship": "An internship is a temporary work experience, often for students or recent graduates, to gain practical skills in a field.",
+    "what is an internship": "An internship is a temporary work experience, often for students or recent graduates, to gain practical skills in a field.",
+    "skills": "Common skills that help in internships include communication, teamwork, programming (for tech), Excel, data analysis, creativity, and time management.",
+    "resume": "A good resume is concise, highlights skills and projects, and is tailored to the internship you are applying for.",
+    "interview": "Internship interviews usually involve questions about your background, skills, projects, and sometimes small technical tests or case studies.",
+    "remote": "Many internships can now be done remotely, but some require you to be on-site depending on the company and role."
+  },
+  "site_guidance": {
+    "hi": "Hello! 👋 I'm your Internship Assistant. You can ask me about internships, skills, or how to use this site.",
+    "hello": "Hi there! I can help you find internships and give guidance on your profile.",
+    "hey": "Hey! Ask me about internship tips, PM Internship scheme, or profile advice.",
+    "how it works": "This site recommends internships based on your profile info: skills, education, interests, and location. Fill in your profile to get the best matches.",
+    "what is this site": "This site recommends internships based on your profile info: skills, education, interests, and location. Fill in your profile to get the best matches.",
+    "no recommendations": "If you see 'No recommendations found', it could be because your profile is incomplete or no internships match your criteria. Try updating your profile or broadening your preferences.",
+    "why no recommendations": "If you see 'No recommendations found', it could be because your profile is incomplete or no internships match your criteria. Try updating your profile or broadening your preferences.",
+    "shows no recommendations": "If you see 'No recommendations found', it could be because your profile is incomplete or no internships match your criteria. Try updating your profile or broadening your preferences.",
+    "profile section": "Profile section hints:\n- Education: Your current or completed degrees (BTech, MBA, MSc, etc.)\n- Skills: Comma-separated skills you have\n- Interests: Select sectors you want internships in\n- Location: City or region you want internships in",
+    "profile fields": "Profile section hints:\n- Education: Your current or completed degrees (BTech, MBA, MSc, etc.)\n- Skills: Comma-separated skills you have\n- Interests: Select sectors you want internships in\n- Location: City or region you want internships in",
+    "profile tips": "Tip: The more accurate and complete your profile, the better the recommendations. Fill in all fields honestly."
+  },
+  "fallbacks": [
+    "Hmm, can you clarify your question?",
+    "I'm here to help! Could you rephrase that?",
+    "Sorry, I don't understand fully. Can you ask differently?",
+    "Interesting! Ask about the PM Internship scheme."
+  ]
+}

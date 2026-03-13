@@ -1,0 +1,80 @@
+title,skills,sector,location,description,date_posted,education_requirement
+Software Engineer Intern,"Python, Java, SQL",Software,Bangalore,"Work on backend services and APIs.",2025-09-01,"btech,bachelor"
+Data Science Intern,"Python, Pandas, NumPy, Machine Learning",Data Science,Mumbai,"Analyze datasets and build predictive models.",2025-09-02,"msc,btech"
+Frontend Developer Intern,"HTML, CSS, JavaScript, React",Software,Hyderabad,,2025-09-03,
+Marketing Intern,"Content Creation, SEO, Social Media",Marketing,Delhi,"Assist with digital campaigns.",2025-09-04,"mba,bachelor"
+UX/UI Design Intern,"Figma, Adobe XD, User Research",Design,Bangalore,"Design wireframes and conduct usability tests.",2025-09-05,
+DevOps Intern,"Docker, Kubernetes, CI/CD, AWS",Infrastructure,Pune,"Maintain CI/CD pipelines and cloud deployments.",2025-09-06,"btech,mtech"
+Product Management Intern,"Roadmapping, Analytics, Communication",Product,Bangalore,,2025-09-07,"mba,bachelor"
+Business Analyst Intern,"Excel, SQL, Data Visualization",Business,Mumbai,"Prepare reports and analyze business data.",2025-09-08,"bachelor,msc"
+Cybersecurity Intern,"Network Security, Python, Ethical Hacking",Security,Chennai,"Perform vulnerability assessments.",2025-09-09,"btech,msc"
+Embedded Systems Intern,"C, C++, Microcontrollers",Hardware,Hyderabad,,2025-09-10,"btech,mtech"
+Research Intern - NLP,"Python, NLP, Transformers",Research,Bangalore,"Work on NLP experiments and model evaluation.",2025-09-11,"phd"
+Finance Intern,"Excel, Financial Analysis, Accounting",Finance,Kolkata,"Assist with budgeting and monthly reporting.",2025-09-12,"bachelor,mba"
+AI Intern,"Python, TensorFlow, PyTorch",Data Science,Bangalore,"Develop AI models.",2025-09-13,"msc,btech"
+Game Developer Intern,"C#, Unity, Game Design",Software,Pune,,2025-09-14,
+Content Writer Intern,"Creative Writing, Blogging, SEO",Marketing,Delhi,"Write blog posts and social content.",2025-09-15,
+Legal Intern,"Legal Research, Drafting, Compliance",Legal,Delhi,,2025-09-16,"llb,law"
+Healthcare Analyst Intern,"Data Analysis, Excel, Healthcare Metrics",Healthcare,Mumbai,"Analyze patient and operational data.",2025-09-17,"bachelor,msc"
+Environmental Research Intern,"Research, Data Analysis, Field Work",Environment,Bangalore,"Collect field data and analyze impact.",2025-09-18,"btech,phd"
+Tourism Intern,"Customer Service, Marketing, Planning",Tourism,Mumbai,,2025-09-19,"bachelor"
+Agriculture Intern,"Plant Science, Soil Analysis, Data Collection",Agriculture,Pune,"Support farm research projects.",2025-09-20,"btech,agriculture"
+Fashion Design Intern,"Sketching, Sewing, CAD",Fashion,Hyderabad,"Assist in designing apparel collections.",2025-09-01,"bachelor"
+Culinary Intern,"Cooking, Kitchen Management, Food Safety",Hospitality,Delhi,,2025-09-02,
+Sports Management Intern,"Event Planning, Marketing, Coordination",Sports,Bangalore,"Support sports events organization.",2025-09-03,"bachelor"
+Cloud Intern,"AWS, Azure, Docker",Infrastructure,Pune,"Maintain cloud infrastructure and automate pipelines.",2025-09-04,"btech"
+QA Intern,"Selenium, Python, Test Automation",Software,Bangalore,"Write automated tests for web apps.",2025-09-05,"btech,bachelor"
+Machine Learning Intern,"Python, Scikit-learn, Pandas",Data Science,Hyderabad,,2025-09-06,"btech"
+Industrial Design Intern,"CAD, Sketching, Product Design",Design,Pune,"Design product prototypes and usability testing.",2025-09-07,
+Blockchain Intern,"Solidity, Ethereum, Smart Contracts",Software,Bangalore,,2025-09-08,"btech"
+HR Intern,"Recruitment, Communication, Excel",Business,Chennai,"Assist with recruitment and HR processes.",2025-09-09,"bachelor"
+IoT Intern,"Arduino, Sensors, Python",Hardware,Hyderabad,,2025-09-10,"btech"
+Economics Research Intern,"Excel, Stata, Data Analysis",Research,Kolkata,"Analyze economic datasets.",2025-09-11,"bachelor"
+Marketing Analytics Intern,"SQL, Python, Analytics",Marketing,Mumbai,,2025-09-12,"bachelor,mba"
+Game QA Intern,"Unity, Testing, Debugging",Software,Pune,"Test game builds and report bugs.",2025-09-13,
+Cloud Security Intern,"AWS, Security, Python",Security,Bangalore,,2025-09-14,"btech"
+UI Intern,"Figma, CSS, HTML",Design,Delhi,"Assist in UI updates and user experience.",2025-09-15,
+Web Developer Intern,"HTML, CSS, JavaScript",Software,Mumbai,,2025-09-16,"btech"
+Data Analytics Intern,"Python, Excel, SQL",Data Science,Bangalore,"Analyze company datasets.",2025-09-17,"bachelor"
+AI Research Intern,"Python, PyTorch, Machine Learning",Data Science,Hyderabad,,2025-09-18,"phd"
+Finance Strategy Intern,"Excel, Financial Modelling, Accounting",Finance,Kolkata,"Support financial planning projects.",2025-09-19,"mba"
+Software QA Intern,"Selenium, Python, Testing",Software,Pune,"Test software and create automation scripts.",2025-09-20,"btech"
+Product Design Intern,"Sketching, CAD, Prototyping",Design,Bangalore,,2025-09-01,
+Cybersecurity Analyst Intern,"Python, Network Security, Ethical Hacking",Security,Chennai,"Perform security audits.",2025-09-02,"btech"
+Marketing Content Intern,"SEO, Blogging, Social Media",Marketing,Delhi,,2025-09-03,
+Mobile UX Intern,"Figma, UX Research, Prototyping",Design,Pune,"Improve mobile application UX.",2025-09-04,
+DevOps Cloud Intern,"Docker, Kubernetes, CI/CD",Infrastructure,Bangalore,,2025-09-05,"btech"
+Research Intern - Data Privacy,"Python, Research, GDPR",Research,Bangalore,"Assist in research on privacy regulations.",2025-09-06,"btech,phd"
+Legal Intern - Corporate,"Legal Research, Contracts, Compliance",Legal,Delhi,,2025-09-07,"llb,law"
+Healthcare Data Intern,"Data Analysis, Python, Healthcare Metrics",Healthcare,Mumbai,"Work on patient data analytics.",2025-09-08,"msc,bachelor"
+Event Management Intern,"Coordination, Planning, Communication",Events,Bangalore,,2025-09-09,
+Agriculture Research Intern,"Plant Science, Soil Analysis, Data Collection",Agriculture,Pune,"Farm and crop research support.",2025-09-10,"btech,agriculture"
+Journalism Intern,"Writing, Editing, Research",Media,Delhi,,2025-09-11,"bachelor"
+Environmental Policy Intern,"Research, Data Analysis, Policy",Environment,Bangalore,"Support policy research projects.",2025-09-12,"btech,phd"
+Tourism Marketing Intern,"Customer Service, Marketing, Planning",Tourism,Mumbai,,2025-09-13,"bachelor"
+Fashion Intern,"Sketching, Sewing, CAD",Fashion,Hyderabad,"Assist in apparel design.",2025-09-14,"bachelor"
+Culinary Assistant Intern,"Cooking, Kitchen Management, Food Safety",Hospitality,Delhi,,2025-09-15,
+Sports Analytics Intern,"Data Analysis, Excel, Sports Metrics",Sports,Bangalore,"Analyze sports performance data.",2025-09-16,"bachelor"
+Software Intern - Backend,"Python, Django, SQL",Software,Bangalore,,2025-09-17,"btech"
+Data Science Intern - NLP,"Python, NLP, Scikit-learn",Data Science,Mumbai,"Work on NLP tasks.",2025-09-18,"msc,btech"
+Frontend Intern - React,"HTML, CSS, JavaScript, React",Software,Hyderabad,,2025-09-19,"bca"
+Marketing Intern - Digital,"Content Creation, SEO, Social Media",Marketing,Delhi,"Assist digital campaigns.",2025-09-20,"mba,bachelor"
+UX Research Intern,"User Research, Surveys, Interviews",Design,Bangalore,,2025-09-01,
+DevOps Intern - Cloud,"Docker, Kubernetes, CI/CD",Infrastructure,Pune,"Maintain cloud infrastructure.",2025-09-02,"btech,mtech"
+Product Intern,"Roadmapping, Analytics, Communication",Product,Bangalore,,2025-09-03,"mba,bachelor"
+Business Analyst Intern - Finance,"Excel, SQL, Financial Modelling",Business,Mumbai,"Analyze financial data.",2025-09-04,"bachelor,msc"
+Cybersecurity Intern - Network,"Network Security, Ethical Hacking",Security,Chennai,,2025-09-05,"btech,msc"
+Embedded Systems Intern - IoT,"C, C++, Microcontrollers, Sensors",Hardware,Hyderabad,"Assist embedded projects.",2025-09-06,"btech,mtech"
+Research Intern - AI,"Python, AI, TensorFlow",Research,Bangalore,,2025-09-07,"phd"
+Finance Intern - Analyst,"Excel, Accounting, SAP",Finance,Kolkata,"Support accounting and reporting.",2025-09-08,"bachelor,mba"
+AI Intern - Research,"Python, PyTorch, Machine Learning",Data Science,Bangalore,,2025-09-09,"msc,btech"
+Game Developer Intern - Mobile,"C#, Unity, Game Design",Software,Pune,"Develop mobile games.",2025-09-10,
+Content Writer Intern - Social,"Writing, Blogging, SEO",Marketing,Delhi,,2025-09-11,
+Legal Intern - Corporate,"Legal Research, Drafting, Compliance",Legal,Delhi,"Support corporate legal tasks.",2025-09-12,"llb,law"
+Healthcare Analyst Intern - Data,"Data Analysis, Excel, Healthcare Metrics",Healthcare,Mumbai,,2025-09-13,"bachelor,msc"
+Environmental Research Intern - Climate,"Research, Data Analysis, Field Work",Environment,Bangalore,"Analyze climate impact data.",2025-09-14,"btech,phd"
+Tourism Intern - Planning,"Customer Service, Marketing, Planning",Tourism,Mumbai,,2025-09-15,"bachelor"
+Agriculture Intern - Farm,"Plant Science, Soil Analysis, Data Collection",Agriculture,Pune,"Assist farm data collection.",2025-09-16,"btech,agriculture"
+Fashion Design Intern - Apparel,"Sketching, Sewing, CAD",Fashion,Hyderabad,,2025-09-17,"bachelor"
+Culinary Intern - Kitchen,"Cooking, Food Safety",Hospitality,Delhi,"Assist in kitchen management.",2025-09-18,
+Sports Management Intern - Events,"Event Planning, Marketing, Coordination",Sports,Bangalore,,2025-09-19,"bachelor"

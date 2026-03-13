@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Internship Recommender</title>
+    <!-- <link rel="stylesheet" href="style.css" /> -->
+     <style>
+      /* ---------- Import Fonts ---------- */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap');
+
+/* ---------- Universal Reset ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--bg-color);
+  color: var(--text-color);
+  font-family: "Inter", sans-serif;
+  transition: all 0.3s ease-in-out;
+  min-height: 100vh;
+  overflow-x: hidden;
+  line-height: 1.6;
+}
+
+/* ---------- Theme Variables ---------- */
+:root {
+  --primary: #4f46e5; /* Indigo */
+  --secondary: #10b981; /* Emerald */
+  --bg-color: #f0f4f8;
+  --text-color: #111827;
+  --card-bg: rgba(255, 255, 255, 0.8);
+  --shadow: rgba(0, 0, 0, 0.15);
+  --gradient: linear-gradient(135deg, #4f46e5, #6366f1);
+}
+
+body.dark {
+  --bg-color: #0f172a;
+  --text-color: #f9fafb;
+  --card-bg: rgba(31, 41, 55, 0.9);
+  --shadow: rgba(0, 0, 0, 0.6);
+  --gradient: linear-gradient(135deg, #6366f1, #4f46e5);
+}
+
+/* ---------- Navbar ---------- */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background: var(--gradient);
+  color: white;
+  border-bottom-left-radius: 18px;
+  border-bottom-right-radius: 18px;
+  box-shadow: 0 8px 20px var(--shadow);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar h1 {
+  font-family: "Poppins", sans-serif;
+  font-size: 1.9rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-shadow: 1px 2px 6px rgba(0,0,0,0.25);
+}
+
+.user-menu {
+  position: relative;
+  cursor: pointer;
+}
+
+#usernameDisplay {
+  font-weight: 600;
+  font-size: 1.05rem;
+  user-select: none;
+}
+
+/* ---------- Dropdown ---------- */
+.dropdown {
+  display: none;
+  position: absolute;
+  top: 120%;
+  right: 0;
+  background: var(--card-bg);
+  backdrop-filter: blur(12px);
+  border-radius: 12px;
+  box-shadow: 0 10px 25px var(--shadow);
+  overflow: hidden;
+}
+
+.dropdown a {
+  display: block;
+  padding: 12px 20px;
+  text-decoration: none;
+  color: var(--text-color);
+  font-weight: 500;
+  font-size: 0.95rem;
+  transition: all 0.25s ease;
+}
+
+.dropdown a:hover {
+  background: var(--secondary);
+  color: white;
+  transform: translateX(5px);
+}
+
+.user-menu:hover .dropdown {
+  display: block;
+}
+
+/* ---------- Theme Toggle ---------- */
+.theme-toggle {
+  display: block;
+  margin: 25px auto;
+  padding: 12px 26px;
+  border: none;
+  border-radius: 30px;
+  background: var(--gradient);
+  color: white;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  box-shadow: 0 8px 18px var(--shadow);
+  transition: all 0.3s ease;
+}
+
+.theme-toggle:hover {
+  transform: scale(1.05) rotate(2deg);
+  box-shadow: 0 10px 25px var(--shadow);
+}
+
+/* ---------- Main Container ---------- */
+.container {
+  max-width: 1150px;
+  margin: 60px auto;
+  padding: 0 20px;
+}
+
+.section-heading {
+  font-family: "Poppins", sans-serif;
+  font-size: 2.2rem;
+  margin-bottom: 12px;
+  text-align: center;
+  color: var(--primary);
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  font-weight: 700;
+}
+
+.section-subheading {
+  text-align: center;
+  margin-bottom: 35px;
+  font-size: 1.05rem;
+  opacity: 0.75;
+}
+
+/* ---------- Internship Cards ---------- */
+#results {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 28px;
+}
+
+.card {
+  background: var(--card-bg);
+  backdrop-filter: blur(14px);
+  padding: 28px 20px;
+  border-radius: 20px;
+  box-shadow: 0 12px 25px var(--shadow);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  text-align: center;
+  font-weight: 500;
+  font-size: 1.1rem;
+  border: 1px solid rgba(255,255,255,0.2);
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.04);
+  box-shadow: 0 18px 40px var(--shadow);
+}
+
+/* ---------- Chatbot Floating Button ---------- */
+.chatbot-btn {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background: var(--gradient);
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 65px;
+  height: 65px;
+  font-size: 1.6rem;
+  cursor: pointer;
+  box-shadow: 0 10px 25px var(--shadow);
+  transition: all 0.25s ease;
+  z-index: 1000;
+}
+
+.chatbot-btn:hover {
+  transform: scale(1.15) rotate(5deg);
+}
+
+/* ---------- Chatbot Window ---------- */
+.chatbot-window {
+  position: fixed;
+  bottom: 100px;
+  right: 30px;
+  width: 360px;
+  height: 470px;
+  background: var(--card-bg);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  box-shadow: 0 12px 35px var(--shadow);
+  display: none;
+  flex-direction: column;
+  overflow: hidden;
+  z-index: 1000;
+  animation: fadeIn 0.4s ease;
+}
+
+.chatbot-messages {
+  flex: 1;
+  padding: 16px;
+  overflow-y: auto;
+  font-size: 0.95rem;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.chatbot-messages .user-msg,
+.chatbot-messages .bot-msg {
+  max-width: 80%;
+  padding: 10px 15px;
+  border-radius: 15px;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.user-msg {
+  background: var(--secondary);
+  color: white;
+  align-self: flex-end;
+  border-bottom-right-radius: 0;
+}
+
+.bot-msg {
+  background: var(--primary);
+  color: white;
+  align-self: flex-start;
+  border-bottom-left-radius: 0;
+}
+
+#chatbot-text {
+  border: none;
+  padding: 12px 15px;
+  outline: none;
+  font-size: 0.95rem;
+  border-top: 1px solid rgba(0,0,0,0.1);
+  flex: 0;
+}
+
+#chatbot-send {
+  border: none;
+  background: var(--primary);
+  color: white;
+  padding: 10px 22px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#chatbot-send:hover {
+  background: var(--secondary);
+  transform: scale(1.05);
+}
+
+/* ---------- Internship Modal ---------- */
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: var(--card-bg);
+  backdrop-filter: blur(15px);
+  padding: 35px;
+  border-radius: 25px;
+  max-width: 600px;
+  width: 90%;
+  box-shadow: 0 14px 38px var(--shadow);
+  animation: fadeIn 0.4s ease;
+  font-size: 1rem;
+}
+
+.modal h2 {
+  font-family: "Poppins", sans-serif;
+  margin-bottom: 15px;
+  color: var(--primary);
+}
+
+.modal-close {
+  float: right;
+  font-size: 1.7rem;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.modal-close:hover {
+  color: var(--secondary);
+}
+
+/* ---------- Animations ---------- */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+     </style>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <h1>Internship Recommender</h1>
+      <div class="user-menu" id="userMenu">
+        <span id="usernameDisplay">▼</span>
+        <div class="dropdown" id="dropdownMenu">
+          <a href="profile.html" id="openProfile">Profile</a>
+          <a href="#" id="logoutBtn">Logout</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Theme toggle (below navbar) -->
+    <button id="theme-toggle" class="theme-toggle">🌙 Toggle Theme</button>
+
+    <!-- Main -->
+    <div class="container">
+      <h3 class="section-heading">Recommended Internships</h3>
+      <div id="status" class="section-subheading"></div>
+      <div id="results">
+        <div class="card">1</div>
+        <div class="card">2</div>
+        <div class="card">3</div>
+        <div class="card">4</div>
+        <div class="card">5</div>
+      </div>
+    </div>
+
+    <!-- Chatbot floating button -->
+    <button id="chatbot-btn" class="chatbot-btn">💬</button>
+
+    <!-- Chatbot window -->
+    <div id="chatbot-window" class="chatbot-window">
+      <div id="chatbot-messages" class="chatbot-messages"></div>
+      <input
+        id="chatbot-text"
+        type="text"
+        placeholder="Ask about PM internship..."
+      />
+      <button id="chatbot-send">Send</button>
+    </div>
+
+    <!-- Internship Modal -->
+    <div id="internship-modal" class="modal">
+      <div class="modal-content">
+        <span id="modal-close" class="modal-close">&times;</span>
+        <h2 id="modal-title"></h2>
+        <p><strong>Location:</strong> <span id="modal-location"></span></p>
+        <p><strong>Sector:</strong> <span id="modal-sector"></span></p>
+        <p><strong>Skills:</strong> <span id="modal-skills"></span></p>
+        <p><strong>Education:</strong> <span id="modal-education"></span></p>
+        <p id="modal-description"></p>
+      </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="navbar.js"></script>
+    <script src="themetoggle.js"></script>
+    <script src="index.js"></script>
+    <script src="chatbot.js"></script>
+  </body>
+</html>
